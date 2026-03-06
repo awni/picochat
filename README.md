@@ -1,0 +1,2 @@
+# picochat
+Nanochat in MLX
